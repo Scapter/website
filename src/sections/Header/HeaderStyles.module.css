@@ -6,6 +6,7 @@
   align-items: center;
   padding: 0 7px;
   height: 50px;
+  box-sizing: border-box;
 }
 .colorMode {
   width: 30px; /* Mutlaka bir genişlik ver */
@@ -16,14 +17,13 @@
 }
 
 .headerWrapper {
-  width: 99vw; /* vw yerine % kullanıyoruz */
+  width: 100%;
   background-color: var(--header-background-color);
 }
 
 ul a {
   text-decoration: none; /* Alt çizgiyi kaldırır */
   color: inherit;
-  margin-right: 25px;
 }
 
 ul {
@@ -45,6 +45,7 @@ li:hover {
 
 .navList {
   display: flex;
+  gap: 25px;
   margin-left: 175px; /* toplu sağ kaydırma */
 }
 
@@ -57,31 +58,41 @@ li:hover {
 @media (max-width: 768px) {
   .container {
     flex-direction: column; /* Yan yana olan elemanları alt alta diz */
+    height: auto;
+    min-height: 50px;
+    padding: 10px 12px;
+    gap: 8px;
   }
   .navList {
-    margin-right: 155px;
+    margin-left: 0;
+    margin-right: 0;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    width: 100%;
   }
   .headerWrapper {
-    width: 100vw;
+    width: 100%;
   }
   .navList.tr a {
-    margin-right: 23px;
+    margin-right: 0;
     font-size: 15px;
     letter-spacing: -0.5px;
   }
   .navList.tr {
-    margin-left: 173px;
+    margin-left: 0;
+    gap: 12px;
   }
   .langBtn {
     padding: 3px 6px !important;
   }
   .sun {
     width: 25px;
-    height: 25x;
+    height: 25px;
   }
   .moon {
     width: 25px;
-    height: 25x;
+    height: 25px;
   }
 }
 
